@@ -49,6 +49,7 @@ android_app {
         "guava",
         "PlatformProperties",
         "modules-utils-fastxmlserializer",
+        "SettingsLib",
         "modules-utils-os",
         "nist-sip",
         "service-entitlement",
@@ -58,6 +59,8 @@ android_app {
         "dropbox_flags_lib",
         "telecom-vendor-ext",
     ],
+
+    defaults: ["SettingsLibDefaults"],
 
     srcs: [
         ":framework-telephony-common-shared-srcs",
